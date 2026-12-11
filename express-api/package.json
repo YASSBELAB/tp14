@@ -11,7 +11,7 @@
     "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --json --outputFile=jest-results.json"
   },
   "dependencies": {
-    "@opentelemetry/auto-instrumentations-node": "^0.83.1",
+    "@opentelemetry/auto-instrumentations-node": "^0.84.1",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
